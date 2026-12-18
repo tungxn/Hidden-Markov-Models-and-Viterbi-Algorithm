@@ -1,0 +1,3 @@
+In terminal, cd into the project directory and run the following command to install the required packages:
+python3 -m pip install matplotlib
+python3 -m pip install biopython
