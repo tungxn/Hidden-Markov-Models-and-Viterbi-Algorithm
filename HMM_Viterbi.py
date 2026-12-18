@@ -313,6 +313,7 @@ def calculate_metrics(actual_states, predicted_states):
 
 
 # Display initial probabilities (learned from the training half)
+print("Parameters learned from TRAINING half: ")
 print("Initial Counts:", initial_counts)
 print("Initial Probabilities:", initial_probabilities)
 
